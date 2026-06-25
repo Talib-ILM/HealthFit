@@ -1,0 +1,257 @@
+/* ===== Responsive Design ===== */
+
+/* Tablet: 768px - 1024px */
+@media (max-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+
+  .diet-summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .metrics-input-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .trends-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-row {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-row-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .calorie-ring-card {
+    justify-content: center;
+  }
+}
+
+/* Mobile: < 768px */
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+    box-shadow: var(--shadow-lg);
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 24px 16px;
+    padding-top: 72px;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard-side {
+    grid-template-columns: 1fr;
+  }
+
+  .calorie-ring-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .diet-summary-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+
+  .summary-value {
+    font-size: 1.3rem;
+  }
+
+  .metrics-input-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .metric-input-card {
+    padding: 16px;
+  }
+
+  .trends-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .meal-item-macros {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .weekly-chart {
+    height: 200px;
+    padding: 16px;
+  }
+
+  .quick-log-buttons {
+    gap: 6px;
+  }
+
+  .btn-quick-log {
+    padding: 6px 12px;
+    font-size: 0.8rem;
+  }
+
+  .water-display {
+    gap: 6px;
+  }
+
+  .water-glass {
+    width: 36px;
+    height: 36px;
+  }
+
+  .modal {
+    max-width: 100%;
+    margin: 10px;
+  }
+}
+
+/* Small Mobile: < 480px */
+@media (max-width: 480px) {
+  .main-content {
+    padding: 16px 12px;
+    padding-top: 64px;
+  }
+
+  .page-header {
+    margin-bottom: 20px;
+  }
+
+  .page-header h1 {
+    font-size: 1.3rem;
+  }
+
+  .subtitle {
+    font-size: 0.85rem;
+  }
+
+  .diet-summary-cards {
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+
+  .summary-card {
+    padding: 16px 12px;
+  }
+
+  .summary-value {
+    font-size: 1.1rem;
+  }
+
+  .summary-label {
+    font-size: 0.7rem;
+  }
+
+  .metrics-input-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .metric-input-card {
+    padding: 16px;
+  }
+
+  .meal-form, .quick-add-form {
+    padding: 16px;
+  }
+
+  .form-row-4 {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card, .summary-card, .macro-bars-card, .water-card,
+  .today-metrics-card, .recent-meals-card, .metric-input-card,
+  .trend-card, .calorie-ring-card {
+    padding: 16px;
+  }
+
+  .weekly-chart {
+    height: 180px;
+    padding: 12px;
+  }
+
+  .chart-value {
+    font-size: 0.6rem;
+  }
+
+  .mood-btn {
+    width: 40px;
+    height: 40px;
+    font-size: 1.2rem;
+  }
+
+  .calorie-ring-wrapper {
+    width: 130px;
+    height: 130px;
+  }
+
+  .ring-value {
+    font-size: 1.4rem;
+  }
+
+  .sidebar {
+    width: 240px;
+  }
+
+  .nav-item {
+    padding: 10px 14px;
+    font-size: 0.85rem;
+  }
+
+  .logo-text {
+    font-size: 1.2rem;
+  }
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print Styles */
+@media print {
+  .sidebar, .mobile-menu-btn, .sidebar-actions {
+    display: none !important;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: 0;
+  }
+}
